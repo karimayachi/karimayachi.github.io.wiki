@@ -14,7 +14,7 @@ Personal goals may clash with value- or community goals, as for instance backwar
   * Decoupling or loosely coupling the viewmodel from the library: getter/setter encapsulation? (even with decorations, if used with Typescript as in https://github.com/gnaeus/knockout-decorators)
 * Optimizations for popular WC-libraries as long as it doesn't conflict with the generic/agnostic/unopinionated requirement
 * Performance over ancient browser compatibility
-* SSR ready? Google is betting heavy on this. The even deprioritized finishing the Material Design Components WCs in lieu of refactoring the existing ones to be SSR ready.
+* SSR ready? Google is betting heavy on this. The even deprioritized finishing the Material Design Components WCs in lieu of refactoring the existing ones to be SSR ready. (https://github.com/material-components/material-components-web-components/issues/1330#issuecomment-632386848)
 * Electron (and similar frameworks) ready. CSP safe, etc.
 
 ### Community goals
