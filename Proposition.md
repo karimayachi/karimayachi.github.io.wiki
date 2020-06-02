@@ -6,6 +6,6 @@ Unfortunately most, if not all modern (composition-)frameworks force a big part 
 
 On the other hand, the existing MVVM-libraries are getting rapidly outdated and don't interact well with modern components or development styles.
 
-We created _insert name here_ from our standpoint that *you* know best what architecture works best for your application in the context of your application landscape. If you want to use MVVM style coding: be our guest. If you want to use Composition: that's great. Use both? No problem.
+We created _insert name here_ from our standpoint that **you** know best what kind of architecture would fit your application and the context of your application landscape. If you want to use MVVM style coding: be our guest. If you want to use Composition: that's great. Use both? No problem.
 
 And for the less experienced developer there are templates available to get you started quickly, either with a composition-style application or with a MVVM-style application.
