@@ -10,16 +10,6 @@ We created _insert name here_ from our standpoint that **you** know best what ki
 
 And for the less experienced developer there are templates available to get you started quickly, either with a composition-style application or with a MVVM-style application.
 
-### MVVM Reinvented
-The 15 years after the introduction of MVVM have seen many flaws and pitfalls, but also fixes and best practices. _insert name here_ sets out to embrace those practices to create a great MVVM and SoC experience.
-
-Some of the points that are addressed:
-- _(placeholder)_ Decoupling the ViewModel from the library
-- _(placeholder)_ Decoupling the View from the ViewModel
-
-### Build for speed
-We have build _insert name here_ with rendering speed in mind. Most Composition frameworks nearly require an SSR module or plugin to approach a native performance experience. With _insert name here_ we stripped most of the ancient browser compatibility code that makes most frameworks bloated and underperformant, while still maintaining compatibility with a wide range of browsers. We believe the choice for SSR is a valid one, but shouldn't be made just to compensate for lack of performance of a framework.
-
 ### Seperation of Concerns
 #### Soc in MVVM (horizontal SoC)
 #### SoC in Composition (vertical SoC)
@@ -31,4 +21,18 @@ If using a Framework has so many advantages, than why would we think unopinionat
 
 However...
 
-...and this is a big 'however'; no concept, no Framework, no methodology is perfect. 
+...(and this is a big 'however') no concept, no Framework, no methodology is perfect. Each method has it's own imperfections or use cases for which it's less suited. Building large applications usually means that you'll encounter many of these situations many times. And while using a Framework helps you out 90% of the time, it's this 10% where you feel limited in your options and you may have to settle for a less than optimal solution, if the optimal solution is not part of the Frameworks standards.
+
+This is what we mean by deliberate architecture. A standard architecture is enormously better than no architecture, but even better still is an architecture that was created by you with your application in mind.
+
+That is why we don't impose a method on the developer. Rather we offer a set of tools that allow you to choose the right method for every (abstraction) level of your applications stack, while maintaining a consistent syntax and workflow.
+
+### Build for speed
+We have build _insert name here_ with rendering speed in mind. Most Composition frameworks nearly require an SSR module or plugin to approach a native performance experience. With _insert name here_ we stripped most of the ancient browser compatibility code that makes most frameworks bloated and underperformant, while still maintaining compatibility with a wide range of browsers. We believe the choice for SSR is a valid one, but shouldn't be made just to compensate for lack of performance of a framework.
+
+### MVVM Reinvented
+The 15 years after the introduction of MVVM have seen many flaws and pitfalls, but also fixes and best practices. _insert name here_ sets out to embrace those practices to create a great MVVM and SoC experience.
+
+Some of the points that are addressed:
+- _(placeholder)_ Decoupling the ViewModel from the library
+- _(placeholder)_ Decoupling the View from the ViewModel
