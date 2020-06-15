@@ -21,5 +21,14 @@ Some of the points that are addressed:
 We have build _insert name here_ with rendering speed in mind. Most Composition frameworks nearly require an SSR module or plugin to approach a native performance experience. With _insert name here_ we stripped most of the ancient browser compatibility code that makes most frameworks bloated and underperformant, while still maintaining compatibility with a wide range of browsers. We believe the choice for SSR is a valid one, but shouldn't be made just to compensate for lack of performance of a framework.
 
 ### Seperation of Concerns
+#### Soc in MVVM (horizontal SoC)
+#### SoC in Composition (vertical SoC)
 
 ### Library vs Framework
+Frameworks usually 'force' the developer to code in a certain way, using certain techniques, certain methods and concepts. And that is not a bad thing! In contrary: this can provide a great developer experience. For instance, it can be a great way for beginning programmers to avoid common pitfalls and bad practices. And for the experienced developer it offers (in general) that a lot of work on non-functional things like performance, security and UI-visuals are already covered, so the developer can focus on writing the business logic.
+
+If using a Framework has so many advantages, than why would we think unopinionated libraries are better? Well, we don't. We love Frameworks for all the aforementioned reasons. 
+
+However...
+
+...and this is a big 'however'; no concept, no Framework, no methodology is perfect. 
