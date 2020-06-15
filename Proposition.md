@@ -15,7 +15,7 @@ And for the less experienced developer there are templates available to get you 
 #### SoC in Composition (vertical SoC)
 
 ### Library vs Framework
-Frameworks usually 'force' the developer to code in a certain way, using certain techniques, certain methods and concepts. And that is not a bad thing! In contrary: this can provide a great developer experience. For instance, it can be a great way for beginning programmers to avoid common pitfalls and bad practices. And for the experienced developer it offers (in general) that a lot of work on non-functional things like performance, security and UI-visuals are already covered, so the developer can focus on writing the business logic.
+Frameworks usually 'force' the developer to code in a certain way, using certain techniques, certain methods and concepts. And that is not a bad thing! In contrary: this can provide a great developer experience. For instance, it can be a great way for beginning developers to avoid common pitfalls and bad practices. For the experienced developer it offers (in general) that a lot of work on non-functional things like performance, security and UI-visuals is already covered, so the developer can focus on writing the business logic.
 
 If using a Framework has so many advantages, than why would we think unopinionated libraries are better? Well, we don't. We love Frameworks for all the aforementioned reasons. 
 
