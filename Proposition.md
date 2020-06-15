@@ -19,3 +19,7 @@ Some of the points that are addressed:
 
 ### Build for speed
 We have build _insert name here_ with rendering speed in mind. Most Composition frameworks nearly require an SSR module or plugin to approach a native performance experience. With _insert name here_ we stripped most of the ancient browser compatibility code that makes most frameworks bloated and underperformant, while still maintaining compatibility with a wide range of browsers. We believe the choice for SSR is a valid one, but shouldn't be made just to compensate for lack of performance of a framework.
+
+### Seperation of Concerns
+
+### Library vs Framework
