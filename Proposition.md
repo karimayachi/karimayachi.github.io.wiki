@@ -21,7 +21,9 @@ If using a Framework has so many advantages, than why would we think unopinionat
 
 However...
 
-...(and this is a big 'however') no concept, no Framework, no methodology is perfect. Each method has it's own imperfections or use cases for which it's less suited. Building large applications usually means that you'll encounter many of these situations many times. And while using a Framework helps you out 90% of the time, it's this 10% where you feel limited in your options and you may have to settle for a less than optimal solution, if the optimal solution is not part of the Frameworks standards.
+_(and this is a big 'however')_
+
+...no concept, no Framework, no methodology is perfect. Each method has it's own imperfections or use cases for which it's less suited. Building large applications usually means that you'll encounter many of these situations many times. And while using a Framework helps you out 90% of the time, it's this 10% where you feel limited in your options and you may have to settle for a less than optimal solution, if the optimal solution is not part of the Frameworks standards.
 
 This is what we mean by deliberate architecture. A standard architecture is enormously better than no architecture, but even better still is an architecture that was created by you with your application in mind.
 
