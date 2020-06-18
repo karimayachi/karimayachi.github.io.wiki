@@ -11,8 +11,17 @@ We created _insert name here_ from our standpoint that **you** know best what ki
 And for the less experienced developer there are templates available to get you started quickly, either with a composition-style application or with a MVVM-style application.
 
 ### Seperation of Concerns
-#### Soc in MVVM (horizontal SoC)
+#### SoC in MVVM (horizontal SoC)
 #### SoC in Composition (vertical SoC)
+
+### Vertical seperation
+If you look at the vertical seperation of a typical application, there are roughly three different abstraction levels:
+- Generic building block elements
+- Application specific elements
+- Business Logic and User Flow elements
+
+#### Generic level
+At this level, the application consists of reusable, generic building blocks. These elements have a function that is generic to most applications. Think of an UI-library with text-field inputs, checkboxes, pills, icon-buttons, etc. But also a bit more abstract: maybe a user card with an avatar. These elements are not specific to the application and are probably configurable (by CSS, attributes, etc) to fit your application. They usually implement a well understood interface to communicate with your application (value-properties, onChange-events, etc) and are reused many times both within and outside of your application.
 
 ### Library vs Framework
 Frameworks usually 'force' the developer to code in a certain way, using certain techniques, certain methods and concepts. And that is not a bad thing! In contrary: this can provide a great developer experience. For instance, it can be a great way for beginning developers to avoid common pitfalls and bad practices. For the experienced developer it offers (in general) that a lot of work on non-functional things like performance, security and UI-visuals is already covered, so the developer can focus on writing the business logic.
