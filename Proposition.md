@@ -14,7 +14,7 @@ And for the less experienced developer there are templates available to get you 
 #### SoC in MVVM (horizontal SoC)
 #### SoC in Composition (vertical SoC)
 
-### Vertical seperation
+### The application stack
 If you look at the vertical seperation of a typical application, there are roughly three different abstraction levels:
 - Low: generic building block elements
 - Intermediate: application specific elements
@@ -23,9 +23,20 @@ If you look at the vertical seperation of a typical application, there are rough
 #### Low abstraction level
 At this level, the application consists of reusable, generic building blocks. These elements have a function that is generic to most applications. Think of an UI-library with text-field inputs, checkboxes, pills, icon-buttons, etc. But also a bit more abstract: maybe a user card with an avatar. These elements are not specific to the application and are probably configurable (by CSS, attributes, etc) to fit your application. They usually implement a well understood interface to communicate with your application (value-properties, onChange-events, etc) and are reused many times both within and outside of your application.
 
+As these elements can be regarded as black box implementations for all intents and purposes, whether they are made by you or pulled in from an outside source / package manager / etc, all architectural choices are valid. It would be completely reasonable to have multiple elements pulled in from different sources that were built on different technologies. That said, a composition style architecture seems right for the job. Web Components, LitElement, maybe even React.
+
 #### High abstraction level
+At the highest abstraction level we define our business logic. At this level the user flow throughout the application is defined and the behavior of all lower level elements come together to make up the functionality of the application. This is completely custom and unique to your application (unless you're making a ToDo-list-app). Reusability is low at this level: every piece of code performs a unique function. Here we need the state of all lower elements to work together to form the overall state of the application.
+Composition frameworks usually address this by propagating state and events up the hierarchy or by implementing a state machine / global state.
+Even before Composition frameworks were a thing this was considered a big mess and for this reason MVVM was created. Indeed a more horizontal SoC would be preferred at this level. At this level we're concerned with abstract functionality and user flow and not so much with more low level technical implementations and state and events.
+Using an MVVM strategy you could aggregate all code for a view (and since a view usually maps to a Unit Of Work, we could consider a view to be an isolated use case) in one place: the ViewModel. And have a library abstract away all low level interaction with the state of the lower elements.
 
 #### Intermediate abstraction level
+So far we saw that a the lowest level composition fits the bill perfectly and at the highest abstraction level we would benefit from a more horizontal approach. But what about the intermediate level? That's where things get tricky.
+At this level we find building blocks that are not as generic as the building blocks from the lowest level (inputs, checkboxes, etc). They may not be useful outside of this application, but are still highly reusable within this application. Think of a comment-section or any type of widget.
+Just as with the low level elements, you could easily think of these building blocks as black box implementations. And as they're probably also used all over the place, it stands to reason that Components would be the best solution at this level. However, at this level, there also is a lot of dependency on the application state and a lot of conditional code to react to user decisions elsewhere in your application. Using event and state propagation would probably again lead to unmanageable code.
+
+**Wouldn't it be great to use one library throughout the whole stack and glue everthing together, while still being able to use the right abstraction level at every step of the way?**
 
 ### Library vs Framework
 Frameworks usually 'force' the developer to code in a certain way, using certain techniques, certain methods and concepts. And that is not a bad thing! In contrary: this can provide a great developer experience. For instance, it can be a great way for beginning developers to avoid common pitfalls and bad practices. For the experienced developer it offers (in general) that a lot of work on non-functional things like performance, security and UI-visuals is already covered, so the developer can focus on writing the business logic.
